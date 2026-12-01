@@ -2,8 +2,7 @@ from typing import Any
 
 
 def all_thing_is_obj(object: Any) -> int:
-    """Identify the container or string type of object and print it.
-    """
+    """Identify the container or string type of object and print it."""
     if isinstance(object, list):
         print(f"List : {type(object)}")
     elif isinstance(object, tuple):
