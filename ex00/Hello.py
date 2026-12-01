@@ -3,14 +3,17 @@ ft_tuple = ("Hello", "toto!")
 ft_set = {"Hello", "Hello", "tutu!"}
 ft_dict = {"Hello" : "titi!"}
 
-# list
+# list (changeable + order + duplicate)
 ft_list.append("World!")
-# tuple
+
+# tuple (unchangeable + order + duplicate)
 ft_tuple = ft_tuple[:1] + ("Germany!",)
-# set
+
+# set (changeable + no-order + no-duplicate)
 ft_set.remove("tutu!")
 ft_set.add("Berlin!")
-# dict
+
+# dict (changeable + order + no-duplicate)
 ft_dict["Hello"] = "42Berlin!"
 
 print(ft_list)
